@@ -1,0 +1,157 @@
+:root {
+  --alto: #DBDBDB;
+  --cold-gray: #141414;
+  --dove-gray: #716F6F;
+  --electric-violet: #854DFF;
+  --gallery: #F0F0F0;
+  --persimmon: #FF5757;
+  --white: #FFF;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  background-color: var(--gallery);
+  font-family: 'Poppins', sans-serif;
+
+  @media screen and (min-width: 768px) {
+    align-items: center;
+    display: flex;
+    justify-content: center;
+    min-height: 100vh;
+  }
+}
+
+.hidden {
+  display: none;
+}
+
+.main-wrapper {
+  background-color: var(--white);
+  border-radius: 2rem 2rem 5rem 2rem;
+  margin-left: auto;
+  margin-right: auto;
+  margin-top: 5rem;
+  max-width: 650px;
+  padding: 2rem 1.5rem;
+  width: 90%;
+
+  @media screen and (min-width: 768px) {
+    margin-top: 0;
+    padding: 3rem 2.5rem;
+    width: unset;
+  }
+}
+
+.form {
+  margin-bottom: 2rem;
+}
+
+.form-groups-wrapper {
+  display: grid;
+  gap: 1.25rem;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  margin-bottom: 2rem;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+}
+
+.form-group.has-error {
+  .form-label {
+    color: var(--persimmon);
+  }
+
+  .form-input {
+    border-color: var(--persimmon);
+  }
+}
+
+.form-label {
+  color: var(--dove-gray);
+  font-size: 0.75rem;
+  letter-spacing: 0.25rem;
+  margin-bottom: 0.25rem;
+  text-transform: uppercase;
+}
+
+.form-input {
+  border-radius: 0.5rem;
+  border: 1px solid var(--alto);
+  color: var(--cold-gray);
+  font-size: 1.25rem;
+  outline: none;
+  padding: 0.5rem;
+
+  @media screen and (min-width: 768px) {
+    max-width: 150px;
+  }
+}
+
+.error-message {
+  color: var(--persimmon);
+  font-size: .75rem;
+  font-style: italic;
+}
+
+.submit-wrapper {
+  align-items: center;
+  display: flex;
+  justify-content: center;
+  position: relative;
+
+  @media screen and (min-width: 768px) {
+    justify-content:right;
+  }
+
+  &:before {
+    border: 1px solid var(--gallery);
+    content: "";
+    left: 0;
+    position: absolute;
+    top: 50%;
+    transform: translateY(50%);
+    width: 100%;
+    z-index: 1;
+  }
+}
+
+.submit-btn {
+  background-color: var(--electric-violet);
+  border-radius: 50%;
+  border: none;
+  height: 5rem;
+  width: 5rem;
+  z-index: 5;
+
+  svg {
+    height: 2rem;
+  }
+}
+
+.result-wrapper {
+  list-style-type: none;
+  margin-bottom: 0;
+  margin-top: 0;
+  padding-left: 0;
+}
+
+.year-result,
+.month-result,
+.day-result {
+  font-size: 3rem;
+  font-style: italic;
+  font-weight: 800;
+
+  @media screen and (min-width: 768px) {
+    font-size: 4rem;
+  }
+
+  span {
+    color: var(--electric-violet);
+  }
+}

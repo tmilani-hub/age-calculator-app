@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<link rel="stylesheet" href="./css/normalize.css" />
+		<link rel="preconnect" href="https://fonts.googleapis.com" />
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+		<link
+			href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,700;1,400;1,800&display=swap"
+			rel="stylesheet"
+		/>
+		<link rel="stylesheet" href="./css/main.css" />
+		<title>Age calculator app</title>
+	</head>
+	<body>
+		<main class="main-wrapper">
+			<form class="form">
+				<div class="form-groups-wrapper">
+					<div class="form-group">
+						<label class="form-label" for="day">Jour</label>
+						<input
+							class="form-input"
+							id="day"
+							name="day"
+							placeholder="24"
+							type="text"
+							required
+						/>
+						<p class="error-message hidden"></p>
+					</div>
+					<div class="form-group">
+						<label class="form-label" for="month">Mois</label>
+						<input
+							class="form-input"
+							id="month"
+							name="month"
+							placeholder="09"
+							type="text"
+							required
+						/>
+						<p class="error-message hidden"></p>
+					</div>
+					<div class="form-group">
+						<label class="form-label" for="year">Année</label>
+						<input
+							class="form-input"
+							id="year"
+							name="year"
+							placeholder="1984"
+							type="text"
+							required
+						/>
+						<p class="error-message hidden"></p>
+					</div>
+				</div>
+				<div class="submit-wrapper">
+					<button id="submit-btn" class="submit-btn" type="submit">
+						<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 46 44">
+							<g fill="none" stroke="#FFF" stroke-width="3">
+								<path
+									d="M1 22.019C8.333 21.686 23 25.616 23 44M23 44V0M45 22.019C37.667 21.686 23 25.616 23 44"
+								/>
+							</g>
+						</svg>
+					</button>
+				</div>
+			</form>
+			<ul class="result-wrapper">
+				<li class="year-result">
+					<span id="year-number" class="year-number">_ _</span>
+					ans
+				</li>
+				<li class="month-result">
+					<span id="month-number" class="month-number">_ _</span>
+					mois
+				</li>
+				<li class="day-result">
+					<span id="day-number" class="day-number">_ _</span>
+					jours
+				</li>
+			</ul>
+		</main>
+		<script src="./app.js"></script>
+	</body>
+</html>
